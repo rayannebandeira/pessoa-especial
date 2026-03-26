@@ -1,24 +1,117 @@
 <!DOCTYPE html>
 <html lang="pt-br">
-  <head>
-	  <meta charset="UTF-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-		<title> Papai </title>
-		<link rel="stylesheet" href="css/estilo.css">
-  </head>
-  <body>
-    <h1>MEUS PAIS</h1>
-    <p>Eu amo muito os meus pais, tipo muito mesmo, e às vezes nem sei explicar direito… é um amor que não cabe em palavras. Eles são, com toda certeza, as pessoas mais importantes da minha vida, meu tudo. Tudo o que eu sou hoje, o jeito que eu penso e vejo o mundo… vem deles.
+<head>
+    <meta charset="UTF-8">
+    <title>Meus Pais 💖</title>
 
-Eu me inspiro neles todos os dias. São minha maior referência de amor, força, caráter e cuidado. Mesmo quando eu erro ou fico meio perdido(a), eu penso neles, nos conselhos, no jeito que eles lidam com as coisas… e isso sempre me ajuda.
+    <style>
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: linear-gradient(135deg, #ff9a9e, #ff4d6d);
+            height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            overflow: hidden;
+        }
 
-Eles são meu porto seguro. Quando eu tô mal, são eles que me acolhem, e quando eu tô feliz, são eles que deixam tudo ainda melhor. Só de saber que eu tenho eles comigo, já me sinto mais forte pra qualquer coisa.
+        .container {
+            background: white;
+            padding: 30px;
+            border-radius: 20px;
+            width: 70%;
+            max-width: 600px;
+            text-align: center;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.2);
+            animation: subir 1.5s ease;
+        }
 
-Eu sou muito grato(a) por tudo o que eles fazem por mim, por cada esforço, cada cuidado, cada gesto de amor. Às vezes eu nem demonstro, mas aqui dentro tem um amor gigante e verdadeiro.
+        h1 {
+            color: #ff4d6d;
+            animation: piscar 2s infinite;
+        }
 
-Se eu pudesse escolher mil vezes, eu escolheria eles como meus pais em todas. Eu amo eles mais do que tudo, pra sempre.
-</p>
-		<br>
-		<p>Assinado: _Seu_nome_completo_</p>
-  </body>
+        p {
+            color: #333;
+            line-height: 1.6;
+            animation: aparecer 2s ease;
+        }
+
+        /* animações */
+        @keyframes subir {
+            from {
+                transform: translateY(50px);
+                opacity: 0;
+            }
+            to {
+                transform: translateY(0);
+                opacity: 1;
+            }
+        }
+
+        @keyframes aparecer {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes piscar {
+            0% { opacity: 1; }
+            50% { opacity: 0.5; }
+            100% { opacity: 1; }
+        }
+
+        /* corações animados */
+        .coracao {
+            position: absolute;
+            color: #ff4d6d;
+            font-size: 20px;
+            animation: subirCoracao 5s linear infinite;
+        }
+
+        @keyframes subirCoracao {
+            from {
+                transform: translateY(100vh);
+                opacity: 1;
+            }
+            to {
+                transform: translateY(-10vh);
+                opacity: 0;
+            }
+        }
+    </style>
+</head>
+
+<body>
+
+    <div class="container">
+        <h1>Meus Pais 💖</h1>
+
+        <p>
+            Eu amo muito os meus pais, tipo muito mesmo, e às vezes nem sei explicar direito…
+            é um amor que não cabe em palavras. Eles são tudo pra mim.
+        </p>
+
+        <p>
+            Eu me inspiro neles todos os dias. Mesmo quando eu erro ou fico perdido(a),
+            eu penso neles… e isso sempre me ajuda.
+        </p>
+
+        <p>
+            Eles são meu porto seguro. Eu amo eles mais do que tudo, pra sempre.
+        </p>
+    </div>
+
+    <!-- corações -->
+    <div class="coracao" style="left:10%">💖</div>
+    <div class="coracao" style="left:30%; animation-delay:1s;">💗</div>
+    <div class="coracao" style="left:50%; animation-delay:2s;">💞</div>
+    <div class="coracao" style="left:70%; animation-delay:3s;">💓</div>
+    <div class="coracao" style="left:90%; animation-delay:4s;">💘</div>
+
+</body>
 </html>
